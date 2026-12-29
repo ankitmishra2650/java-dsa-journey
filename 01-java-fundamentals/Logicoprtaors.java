@@ -1,6 +1,6 @@
 
 
-public class Logicoprtaors {
+public class Logicopertaors {
     public static void main(String [] args){
         int age = 21;
         if (age>=18 && age<=25){
